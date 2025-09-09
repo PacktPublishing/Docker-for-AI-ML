@@ -7,7 +7,7 @@ numpy==1.24.3          # Numerical operations, arrays, and matrix support (used 
 # ---------------------------------------------
 # 🧠 MACHINE LEARNING
 # ---------------------------------------------
-scikit-learn==1.2.2    # Classic ML models (regression, classification, clustering), preprocessing, model evaluation
+scikit-learn==1.5.0    # Classic ML models (regression, classification, clustering), preprocessing, model evaluation
 xgboost==1.7.5
 # ---------------------------------------------
 # 📈 VISUALIZATION
